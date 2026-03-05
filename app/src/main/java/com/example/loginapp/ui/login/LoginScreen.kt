@@ -2,6 +2,9 @@ package com.example.loginapp.ui.login
 
 import androidx.compose.foundation.layout.*
 import androidx.compose.material3.*
+import androidx.compose.foundation.Image
+import androidx.compose.ui.res.painterResource
+import com.example.loginapp.R
 import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -75,6 +78,12 @@ fun LoginScreen(
                         color = MaterialTheme.colorScheme.onPrimary
                     )
                 } else {
+                    Image(
+                        painter = painterResource(id = R.drawable.logo_google),
+                        contentDescription = "Google logo",
+                        modifier = Modifier.size(18.dp)
+                    )
+                    Spacer(modifier = Modifier.width(10.dp))
                     Text(text = "Sign in with Google")
                 }
             }
