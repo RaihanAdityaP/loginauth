@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "488893409545",
+    "project_id": "login-app-auth-6e85d",
+    "storage_bucket": "login-app-auth-6e85d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:488893409545:android:43d773320bc92424fa4bd8",
+        "android_client_info": {
+          "package_name": "com.example.loginapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "488893409545-nubloo179o0vpv3555qims5i8siao8sq.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyASh9GKpTmVrDV7cQfF38fbAFIYb5gyGlA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "488893409545-nubloo179o0vpv3555qims5i8siao8sq.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
